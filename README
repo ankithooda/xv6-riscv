@@ -46,3 +46,11 @@ You will need a RISC-V "newlib" tool chain from
 https://github.com/riscv/riscv-gnu-toolchain, and qemu compiled for
 riscv64-softmmu.  Once they are installed, and in your shell
 search path, you can run "make qemu".
+
+INSTALLING REQUIRED PACAKGES ON UBUNTU 24.04
+
+- sudo apt install qemu-system-misc opensbi u-boot-qemu
+
+- sudo apt install gcc-riscv64-linux-gnu g++-riscv64-linux-gnu binutils-riscv64-linux-gnu
+
+Once the above packages are done simply run "make qemu:
